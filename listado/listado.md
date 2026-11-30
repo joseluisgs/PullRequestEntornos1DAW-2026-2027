@@ -11,4 +11,4 @@ Alumnado:
 - Izan Nikolov Gajero
 - Pablo Ramos Munoz
 - Cristopher Alegre Medina
-
+- Juan Eduardo Núñez De La Cruz
